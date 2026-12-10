@@ -1,0 +1,26 @@
+
+# Environment and secrets
+.env
+
+# Virtual environment
+.venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local database
+db.sqlite3
+
+# Django cache
+django_cache/
+
+# IDE
+.vscode/
+
+# Test and diagnostic outputs
+nearby_stations.json
+route_geometry.json
+route_stations.json
+strict_price_matches.json
